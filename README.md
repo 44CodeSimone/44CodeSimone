@@ -1,12 +1,16 @@
 <div align="center">
 
+<img src="https://avatars.githubusercontent.com/u/181957349?v=4" width="140" alt="Simone da Silva" />
+
 # Simone da Silva
 
 ### Founder of 44CODE · Software Engineer · Systems Analyst
 
 **Secure systems · SaaS architecture · AI automation · Cybersecurity**
 
-[44CODE](https://44code.tech/) · [LinkedIn](https://www.linkedin.com/in/simone-da-silva-44code/) · [Email](mailto:tecnologia.44code@outlook.com) · [WhatsApp](https://wa.me/554999256721)
+[![44CODE](https://img.shields.io/badge/44CODE-10272D?style=flat-square&logo=googlechrome&logoColor=white)](https://44code.tech/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/simone-da-silva-44code/) [![Email](https://img.shields.io/badge/Email-0078D4?style=flat-square&logo=maildotru&logoColor=white)](mailto:tecnologia.44code@outlook.com) [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/554999256721)
+
+[🇺🇸 English](#-english) · [🇧🇷 Português](#-português)
 
 </div>
 
@@ -18,7 +22,11 @@ I design and build secure, scalable software systems that turn real operational 
 
 As the founder of **[44CODE](https://44code.tech/)**, I work across software architecture, backend engineering, intelligent automation and cybersecurity. My portfolio combines product thinking with hands-on delivery: APIs, SaaS platforms, multi-tenant systems, data governance and AI-assisted workflows.
 
-### What I build
+### 💻 What I build
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white) ![React Native](https://img.shields.io/badge/React_Native-087EA4?style=flat-square&logo=react&logoColor=white)
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-16865D?style=flat-square&logo=supabase&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) 
 
 | Area | Practice |
 | --- | --- |
@@ -31,7 +39,7 @@ As the founder of **[44CODE](https://44code.tech/)**, I work across software arc
 | **AI & automation** | Controlled LLM flows, intelligent assistants and process automation |
 | **IT foundations** | Windows Server, Active Directory and infrastructure support |
 
-### Selected work
+### 🚀 Selected work
 
 <div align="center">
 
@@ -45,7 +53,7 @@ As the founder of **[44CODE](https://44code.tech/)**, I work across software arc
 
 </div>
 
-### More projects and experiments
+### 🗂️ More projects and experiments
 
 These repositories are part of my broader product and learning portfolio. They are listed here to show the range of problems I work on; the source code remains in their respective repositories.
 
@@ -62,13 +70,13 @@ These repositories are part of my broader product and learning portfolio. They a
 | **[MCP / Context experiments](https://github.com/44CodeSimone/serversmcp)** | Study and reference work around Model Context Protocol servers and AI tool integration. |
 | **[Context7 workspace](https://github.com/44CodeSimone/context7)** | Documentation and developer-tooling research workspace. |
 
-### Engineering perspective
+### 🛡️ Engineering perspective
 
 > Business problem → architecture → secure implementation → automation → continuous improvement
 
 I care about clear business rules, explicit boundaries, traceable data, secure defaults and systems that can evolve without losing their structure.
 
-### Education and certifications
+### 🎓 Education and certifications
 
 - Degree in Systems Analysis and Information Technology
 - Postgraduate studies in **Web Application Development**, **Cloud Computing**, **Software Architecture** and **Database Systems** — in progress, expected completion in November 2027
@@ -77,7 +85,7 @@ I care about clear business rules, explicit boundaries, traceable data, secure d
 - **Ocean** backend development track
 - Additional training in health information technology, including e-SUS implementation and the Rede Nacional de Dados em Saúde
 
-### Current focus
+### 🎯 Current focus
 
 Backend engineering, SaaS product architecture, Supabase/PostgreSQL, cloud infrastructure, cybersecurity, DevSecOps and AI-powered automation.
 
@@ -89,7 +97,11 @@ Sou fundadora da **[44CODE](https://44code.tech/)**, analista de sistemas e dese
 
 Minha atuação combina arquitetura de software, engenharia backend, automação inteligente e cibersegurança. O portfólio reúne APIs, plataformas SaaS, sistemas multi-tenant, governança de dados e fluxos de IA aplicados a negócios.
 
-### O que eu construo
+### 💻 O que eu construo
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white) ![React Native](https://img.shields.io/badge/React_Native-087EA4?style=flat-square&logo=react&logoColor=white)
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-16865D?style=flat-square&logo=supabase&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 | Área | Atuação |
 | --- | --- |
@@ -102,7 +114,7 @@ Minha atuação combina arquitetura de software, engenharia backend, automação
 | **IA e automação** | Fluxos controlados com LLMs, assistentes inteligentes e automação de processos |
 | **Fundamentos de TI** | Windows Server, Active Directory e infraestrutura |
 
-### Projetos em destaque
+### 🚀 Projetos em destaque
 
 - **[Água Nativa](https://github.com/44CodeSimone/agua-nativa)** — arquitetura SaaS multi-tenant para associações de água rural, com modelagem de domínio, faturamento, isolamento de dados e trilhas de auditoria.
 - **[Turistei](https://github.com/44CodeSimone/turistei)** — arquitetura de marketplace de turismo com PostgreSQL/Supabase, RLS, triggers, RPCs e automação financeira.
@@ -110,7 +122,7 @@ Minha atuação combina arquitetura de software, engenharia backend, automação
 - **[Python API Chat IA](https://github.com/44CodeSimone/python-api-chat-ia)** — API REST em Flask com respostas controladas por IA, validação JSON e filtros de conteúdo.
 - **Axion / Nexa 44** — conceitos de assistentes para suporte operacional, fluxos inteligentes e uso prático de IA em sistemas de negócio.
 
-### Mais projetos e experimentos
+### 🗂️ Mais projetos e experimentos
 
 Estes repositórios fazem parte do meu portfólio de produtos e estudos. Eles mostram a amplitude dos problemas em que atuo; o código-fonte continua nos respectivos repositórios.
 
@@ -127,7 +139,7 @@ Estes repositórios fazem parte do meu portfólio de produtos e estudos. Eles mo
 | **[Estudos MCP / Context](https://github.com/44CodeSimone/serversmcp)** | Estudos e referências sobre servidores MCP e integração de ferramentas de IA. |
 | **[Workspace Context7](https://github.com/44CodeSimone/context7)** | Pesquisa em documentação e ferramentas para desenvolvedores. |
 
-### Formação e certificações
+### 🎓 Formação e certificações
 
 - Graduação em Análise de Sistemas e Tecnologia da Informação
 - Pós-graduações em **Desenvolvimento em Aplicações Web**, **Computação em Nuvem**, **Arquitetura de Software** e **Banco de Dados** — em andamento, com término previsto para novembro de 2027
@@ -136,7 +148,7 @@ Estes repositórios fazem parte do meu portfólio de produtos e estudos. Eles mo
 - Trilha de backend pelo programa **Ocean**
 - Cursos complementares em tecnologia da informação em saúde, incluindo implementação e uso do e-SUS e a Rede Nacional de Dados em Saúde
 
-### Foco atual
+### 🎯 Foco atual
 
 Engenharia backend, arquitetura de produtos SaaS, Supabase/PostgreSQL, infraestrutura cloud, cibersegurança, DevSecOps e automação com inteligência artificial.
 
