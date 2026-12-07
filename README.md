@@ -41,34 +41,29 @@ As the founder of **[44CODE](https://44code.tech/)**, I work across software arc
 
 ### 🚀 Selected work
 
-<div align="center">
-
 | Project | Focus |
 | --- | --- |
-| **[Água Nativa](https://github.com/44CodeSimone/agua-nativa)** | Multi-tenant SaaS architecture for rural water associations, with domain modeling, billing, tenant isolation and audit trails. |
-| **[Turistei](https://github.com/44CodeSimone/turistei)** | Tourism marketplace architecture with PostgreSQL/Supabase governance, RLS, triggers, RPCs and financial automation. |
-| **[44CODE Site Oficial](https://github.com/44CodeSimone/44code-site-oficial)** | Institutional platform built with TypeScript, React, SSR, design tokens and Cloudflare Workers. |
-| **[Python API Chat IA](https://github.com/44CodeSimone/python-api-chat-ia)** | Flask REST API with controlled AI responses, JSON validation, content filtering and integration-ready automation. |
-| **Axion / Nexa 44** | Assistant concepts for operational support, intelligent workflows and practical AI inside business systems. |
-
-</div>
+| **Dona Dora Boutique** | E-commerce, checkout, Mercado Pago, Melhor Envio, inventory security and order tracking. Store published; specific improvements validated in staging, production rollout unconfirmed. |
+| **Água Nativa** | Multi-tenant SaaS for rural water associations, including backend, domain modeling, billing, tenant isolation and audit trails. In development. |
+| **TuristiK × 44CODE** | Product discovery, commercial briefing, traveler journey, MVP roadmap and technical proposal website. Briefing and proposal, not a completed marketplace. |
+| **[44CODE & Nexa](https://44code.tech/)** | Institutional platform with TypeScript, React, SSR, design tokens and Cloudflare Workers; AI assistant for contact qualification. Published. |
+| **Turistei** | Tourism marketplace architecture with PostgreSQL/Supabase, RLS, triggers, RPCs and financial automation; includes the Urubici destination initiative. In development. |
+| **Serenar Bem-Estar** | Wellness platform, scheduling, CMS and administrative workflows. Site published; rollout of specific administrative changes unconfirmed. |
+| **Luz do Pampa** | Made-to-order artisan catalog, protected administration and WhatsApp integration. Implemented; public deployment unconfirmed. |
+| **Python API Chat IA** | Flask REST API prototype with controlled AI responses, JSON validation, content filtering and integration-ready automation. |
+| **44CODE SaaS** | Early-stage multi-tenant platform for scheduling and operations in health, beauty and wellness; business workflows not yet implemented. |
+| **[Simone da Silva — Portfolio](https://simone-builds-stories.lovable.app)** | Professional portfolio application with React, TypeScript, TanStack Start and individual case studies. |
 
 ### 🗂️ More projects and experiments
 
-These repositories are part of my broader product and learning portfolio. They are listed here to show the range of problems I work on; the source code remains in their respective repositories.
-
-| Repository | Portfolio signal |
+| Project | Focus |
 | --- | --- |
-| **[Água Nativa Backend](https://github.com/44CodeSimone/agua-nativa-backend)** | Backend workspace for the Água Nativa SaaS platform. |
-| **[Turistik × 44CODE Briefing](https://github.com/44CodeSimone/turistik-44code-briefing)** | Commercial briefing and product discovery platform for tourism projects. |
-| **[Turistei Urubici](https://github.com/44CodeSimone/turisteiurubici)** | Tourism product and destination experience initiative. |
-| **[Serenar Bem-Estar](https://github.com/44CodeSimone/serenar-bemestar)** | Digital product focused on wellness and customer experience. |
-| **[Dona Dora Premium Style](https://github.com/44CodeSimone/dona-dora-premium-style)** | Premium commerce platform with catalog, account and operational workflows. |
-| **[Dona Dora Core / Boutique Heartbeat](https://github.com/44CodeSimone/boutique-heartbeat)** | Product continuity and project-import workspace for the Dona Dora platform. |
-| **[Luz do Pampa Admin](https://github.com/44CodeSimone/luz-do-pampa-admin)** | Digital catalog and administration experience for a made-to-order artisan brand. |
-| **[Task Manager using Flask](https://github.com/44CodeSimone/Task-Manager-using-Flask)** | Authenticated Flask application with CRUD, SQLAlchemy, secure passwords and tests. |
-| **[MCP / Context experiments](https://github.com/44CodeSimone/serversmcp)** | Study and reference work around Model Context Protocol servers and AI tool integration. |
-| **[Context7 workspace](https://github.com/44CodeSimone/context7)** | Documentation and developer-tooling research workspace. |
+| **Axion** | Assistant concepts for operational support and intelligent workflows; Nexa is presented with 44CODE above. |
+| **Task Manager using Flask** | Authenticated Flask application with CRUD, SQLAlchemy, secure passwords and tests. |
+| **MCP / Context7** | Study and reference work around MCP servers, AI tool integration, documentation and developer tooling. |
+| **[PdfCraft](https://github.com/44CodeSimone/pdfcraft)** | Third-party open-source PDF workbench in Rust; reference repository, not claimed as original work. |
+
+Related repositories are grouped by product. Private source code remains restricted to authorized collaborators.
 
 ### 🛡️ Engineering perspective
 
@@ -116,28 +111,29 @@ Minha atuação combina arquitetura de software, engenharia backend, automação
 
 ### 🚀 Projetos em destaque
 
-- **[Água Nativa](https://github.com/44CodeSimone/agua-nativa)** — arquitetura SaaS multi-tenant para associações de água rural, com modelagem de domínio, faturamento, isolamento de dados e trilhas de auditoria.
-- **[Turistei](https://github.com/44CodeSimone/turistei)** — arquitetura de marketplace de turismo com PostgreSQL/Supabase, RLS, triggers, RPCs e automação financeira.
-- **[44CODE Site Oficial](https://github.com/44CodeSimone/44code-site-oficial)** — plataforma institucional em TypeScript, React, SSR, design tokens e Cloudflare Workers.
-- **[Python API Chat IA](https://github.com/44CodeSimone/python-api-chat-ia)** — API REST em Flask com respostas controladas por IA, validação JSON e filtros de conteúdo.
-- **Axion / Nexa 44** — conceitos de assistentes para suporte operacional, fluxos inteligentes e uso prático de IA em sistemas de negócio.
+| Projeto | Atuação |
+| --- | --- |
+| **Dona Dora Boutique** | E-commerce, checkout, Mercado Pago, Melhor Envio, segurança de estoque e acompanhamento de pedidos. Loja publicada; melhorias específicas homologadas em staging, implantação em produção não confirmada. |
+| **Água Nativa** | SaaS multi-tenant para associações rurais de água, incluindo backend, modelagem de domínio, faturamento, isolamento e auditoria. Em desenvolvimento. |
+| **TuristiK × 44CODE** | Descoberta de produto, briefing comercial, jornada do viajante, roadmap do MVP e site da devolutiva técnica. Briefing e proposta, não um marketplace concluído. |
+| **[44CODE & Nexa](https://44code.tech/)** | Plataforma institucional com TypeScript, React, SSR, design tokens e Cloudflare Workers; assistente de IA para qualificação de contatos. Publicado. |
+| **Turistei** | Arquitetura de marketplace turístico com PostgreSQL/Supabase, RLS, triggers, RPCs e automação financeira; inclui a iniciativa de destino Urubici. Em desenvolvimento. |
+| **Serenar Bem-Estar** | Plataforma de bem-estar, agendamentos, CMS e fluxos administrativos. Site publicado; implantação de alterações administrativas específicas não confirmada. |
+| **Luz do Pampa** | Catálogo artesanal sob encomenda, administração protegida e integração com WhatsApp. Implementado; publicação pública não confirmada. |
+| **Python API Chat IA** | Protótipo de API REST Flask com respostas controladas por IA, validação JSON, filtros de conteúdo e automação preparada para integrações. |
+| **44CODE SaaS** | Plataforma multi-tenant em fase inicial para agendamento e operação em saúde, estética e bem-estar; fluxos de negócio ainda não implementados. |
+| **[Simone da Silva — Portfólio](https://simone-builds-stories.lovable.app)** | Aplicação de portfólio profissional com React, TypeScript, TanStack Start e estudos de caso individuais. |
 
 ### 🗂️ Mais projetos e experimentos
 
-Estes repositórios fazem parte do meu portfólio de produtos e estudos. Eles mostram a amplitude dos problemas em que atuo; o código-fonte continua nos respectivos repositórios.
-
-| Repositório | O que demonstra |
+| Projeto | Atuação |
 | --- | --- |
-| **[Água Nativa Backend](https://github.com/44CodeSimone/agua-nativa-backend)** | Workspace backend da plataforma SaaS Água Nativa. |
-| **[Turistik × 44CODE Briefing](https://github.com/44CodeSimone/turistik-44code-briefing)** | Plataforma de briefing comercial e descoberta de produto para turismo. |
-| **[Turistei Urubici](https://github.com/44CodeSimone/turisteiurubici)** | Iniciativa de produto turístico e experiências de destino. |
-| **[Serenar Bem-Estar](https://github.com/44CodeSimone/serenar-bemestar)** | Produto digital voltado a bem-estar e experiência do cliente. |
-| **[Dona Dora Premium Style](https://github.com/44CodeSimone/dona-dora-premium-style)** | Plataforma de comércio premium com catálogo e fluxos operacionais. |
-| **[Dona Dora Core / Boutique Heartbeat](https://github.com/44CodeSimone/boutique-heartbeat)** | Workspace de continuidade e importação do projeto Dona Dora. |
-| **[Luz do Pampa Admin](https://github.com/44CodeSimone/luz-do-pampa-admin)** | Catálogo digital e administração para marca artesanal sob encomenda. |
-| **[Task Manager using Flask](https://github.com/44CodeSimone/Task-Manager-using-Flask)** | Aplicação Flask autenticada com CRUD, SQLAlchemy, senhas seguras e testes. |
-| **[Estudos MCP / Context](https://github.com/44CodeSimone/serversmcp)** | Estudos e referências sobre servidores MCP e integração de ferramentas de IA. |
-| **[Workspace Context7](https://github.com/44CodeSimone/context7)** | Pesquisa em documentação e ferramentas para desenvolvedores. |
+| **Axion** | Conceitos de assistentes para suporte operacional e fluxos inteligentes; Nexa está apresentada com a 44CODE acima. |
+| **Task Manager using Flask** | Aplicação Flask autenticada com CRUD, SQLAlchemy, senhas seguras e testes. |
+| **MCP / Context7** | Estudos e referências sobre servidores MCP, integração de ferramentas de IA, documentação e ferramentas para desenvolvedores. |
+| **[PdfCraft](https://github.com/44CodeSimone/pdfcraft)** | Ferramenta PDF open source de terceiros em Rust; repositório de referência, sem reivindicação de autoria original. |
+
+Repositórios relacionados estão agrupados por produto. O código-fonte privado permanece restrito a colaboradores autorizados.
 
 ### 🎓 Formação e certificações
 
